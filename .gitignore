@@ -1,0 +1,5 @@
+# Model files are published as GitHub release assets, never committed.
+# GitHub rejects any file over 100 MB in a git push.
+*.bin
+*.gguf
+*.onnx
